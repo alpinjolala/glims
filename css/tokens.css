@@ -1,0 +1,247 @@
+/* Token desain GLiMS v1.0.0: palet merek terkunci (Putih 60%, Biru 30%, Kuning & Hijau 10%) terkalibrasi WCAG AA */
+
+:root {
+  --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* 60% Kanvas & Permukaan (Putih) */
+  --bg-page: #FFFFFF;
+  --bg-canvas: #F8FAFC;
+  --bg-card: #FFFFFF;
+  --bg-subtle: #F1F5F9;
+
+  /* 30% Struktur & Navigasi (Biru & Biru Muda) */
+  --brand-blue: #1E40AF;
+  --brand-blue-dark: #1E3A8A;
+  --brand-blue-soft: #DBEAFE;
+  --brand-sky: #38BDF8;
+  --brand-surface: #EFF6FF;
+  --brand-border: #BFDBFE;
+
+  /* 10% Aksen Semantik (Kuning & Hijau) */
+  --brand-yellow: #FACC15;
+  --brand-yellow-text: #854D0E;
+  --brand-yellow-bg: #FEF9C3;
+  --brand-green: #15803D;
+  --brand-green-vivid: #16A34A;
+  --brand-green-bg: #DCFCE7;
+  --brand-green-text: #166534;
+
+  /* Tipografi & Garis (Kontras >= 4.5:1 di atas #FFFFFF dan #F8FAFC) */
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+  --border-color: #E2E8F0;
+  --border-mist: #E2E8F0;
+
+  /* Aksen Aktif */
+  --accent: var(--brand-blue);
+  --accent-dark: var(--brand-blue-dark);
+  --accent-soft: var(--brand-blue-soft);
+  --accent-ring: rgba(30, 64, 175, 0.22);
+  --card-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  --card-shadow-hover: 0 8px 22px rgba(15, 23, 42, 0.09);
+
+  /* Status Semantik */
+  --green: var(--brand-green);
+  --green-bg: var(--brand-green-bg);
+  --green-text: var(--brand-green-text);
+  --blue-bg: var(--brand-blue-soft);
+  --blue-text: #1E40AF;
+  --amber: #A16207;
+  --amber-bg: var(--brand-yellow-bg);
+  --amber-text: var(--brand-yellow-text);
+  --red: #DC2626;
+  --red-dark: #B91C1C;
+  --red-bg: #FEE2E2;
+  --red-text: #991B1B;
+  --cyan-bg: #E0F2FE;
+  --cyan-text: #075985;
+
+  /* Alias kompatibilitas token agar komponen eksisting tetap sinkron */
+  --sky-primary: var(--brand-blue);
+  --sky-primary-dark: var(--brand-blue-dark);
+  --sky-surface: var(--brand-surface);
+  --sky-border: var(--brand-border);
+  --sky-shadow-hover: var(--card-shadow-hover);
+  --indigo-primary: var(--brand-blue);
+  --indigo-soft: var(--brand-surface);
+  --indigo-canvas: var(--bg-canvas);
+  --purple-bg: var(--brand-blue-soft);
+  --purple-text: #1E40AF;
+
+  /* Skala Radius & Tata Letak (bervariasi fungsional, bukan serba pil) */
+  --radius-sm: 6px;
+  --radius-btn: 8px;
+  --radius-input: 8px;
+  --radius-card: 12px;
+  --radius-pill: 9999px;
+  --sidebar-w: 260px;
+  --topbar-h: 64px;
+  --transition: 160ms ease;
+}
+
+html[data-portal="admin"] {
+  --bg-page: var(--bg-canvas);
+}
+
+/* Mode Gelap Terkalibrasi WCAG AA */
+html[data-theme="dark"] {
+  --bg-page: #0B1220;
+  --bg-canvas: #0F172A;
+  --bg-card: #162033;
+  --bg-subtle: #1E293B;
+  --brand-surface: #132540;
+  --brand-border: #1E3A5F;
+  --brand-blue-soft: rgba(56, 189, 248, 0.16);
+  --text-primary: #F1F5F9;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
+  --border-color: #273549;
+  --border-mist: #273549;
+  --accent: #2563EB;
+  --accent-dark: #1D4ED8;
+  --accent-soft: rgba(56, 189, 248, 0.16);
+  --accent-ring: rgba(56, 189, 248, 0.3);
+  --card-shadow: 0 4px 18px rgba(0, 0, 0, 0.34);
+  --card-shadow-hover: 0 10px 26px rgba(0, 0, 0, 0.45);
+  --green: #15803D;
+  --green-bg: rgba(22, 163, 74, 0.22);
+  --green-text: #86EFAC;
+  --blue-bg: rgba(56, 189, 248, 0.18);
+  --blue-text: #7DD3FC;
+  --amber: #FACC15;
+  --amber-bg: rgba(250, 204, 21, 0.18);
+  --amber-text: #FDE047;
+  --red: #DC2626;
+  --red-dark: #EF4444;
+  --red-bg: rgba(220, 38, 38, 0.2);
+  --red-text: #FCA5A5;
+  --cyan-bg: rgba(56, 189, 248, 0.18);
+  --cyan-text: #7DD3FC;
+  --sky-primary: #38BDF8;
+  --sky-primary-dark: #7DD3FC;
+  --indigo-primary: #38BDF8;
+  --purple-bg: rgba(56, 189, 248, 0.18);
+  --purple-text: #7DD3FC;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-body);
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--text-primary);
+  background: var(--bg-page);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-heading);
+  margin: 0;
+  color: var(--text-primary);
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+a { color: var(--sky-primary); text-decoration: none; cursor: pointer; }
+a:hover { text-decoration: underline; }
+img { max-width: 100%; display: block; }
+button, input, select, textarea { font-family: inherit; font-size: inherit; }
+
+button:not(:disabled),
+[role="button"]:not([aria-disabled="true"]),
+select:not(:disabled),
+summary {
+  cursor: pointer;
+}
+
+button:disabled,
+input:disabled,
+select:disabled,
+textarea:disabled {
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 2px solid var(--sky-primary);
+  outline-offset: 2px;
+}
+
+.tabular { font-variant-numeric: tabular-nums; }
+.mono { font-family: var(--font-mono); font-size: 12.5px; }
+.hidden { display: none !important; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); }
+
+/* Bilah Progres Loading Global di Puncak Layar */
+.top-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3.5px;
+  z-index: 2000;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 180ms ease;
+  background: rgba(30, 64, 175, 0.12);
+}
+.top-progress.active { opacity: 1; }
+.top-progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #1E40AF 0%, #38BDF8 65%, #FACC15 100%);
+  transition: width 240ms ease;
+}
+
+/* Splash & Offline Banner */
+.boot-splash {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  color: var(--text-secondary);
+}
+.boot-spinner {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 3px solid var(--border-color);
+  border-top-color: var(--accent);
+  animation: spin 0.7s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.offline-banner {
+  position: sticky;
+  top: 0;
+  z-index: 1200;
+  background: var(--brand-yellow-bg);
+  color: var(--brand-yellow-text);
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  border-bottom: 1px solid #FDE047;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
